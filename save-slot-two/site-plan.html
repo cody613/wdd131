@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en-us">
+	<head>
+		<meta charset="utf-8" />
+		<title>Save Slot Two</title>
+		<link type="text/css" rel="stylesheet" href="site-plan.css" />
+		<link rel="icon" href="images/favicon.ico" />
+	</head>
+
+	<body>
+		<header>
+			<h1>Save Slot Two Project Plan</h1>
+			<h2>Cody Hewitt</h2>
+			<h2>WDD 131.A1</h2>
+		</header>
+		<main>
+			
+			<hr />
+			<h2>Overview</h2>
+			<h3>Purpose</h3>
+			<p>
+				Save Slot Two is a couch co-op and retro game planning guide designed for dads to
+				organize the classic and modern games they want to play with their kids one day. Our
+				guests can filter titles by age bracket and play style and build a simple family
+				gaming roadmap.
+			</p>
+
+			<h3>Audience</h3>
+			<p>
+				The primary guests at Save Slot Two are gaming dads of all ages looking for
+				age-appropriate couch co-op and classic games to bond with their children over. Our
+				secondary guests are anyone looking for quick and reliable game recommendations that
+				they can share with their loved ones.
+			</p>
+
+			<h3>Dynamic Elements</h3>
+			<p>
+				JavaScript will use an ES module with multiple functions to manage an array of game
+				objects (title, id, rating, playStyle, decade,
+				ageBracket, dadTip, etc). Event listeners on the Age Bracket and Play
+				Style filter menus of the Home Page call functions that use filter() and map() to
+				update the DOM with matching game cards, with if/else handling empty results. On
+				the Growing-Up Roadmap page, click events let guests add or remove games in a
+				personal roadmap list and update the total game count, using if/else to handle
+				duplicates and an empty list.
+			</p>
+
+			<hr />
+			<h2>Branding</h2>
+			<h3>Website Logo</h3>
+			<img 
+				src="images/logo.jpg"
+				alt="Retro Controller Logo"
+				width="240" />
+			<hr />
+			<h2>Style Guide</h2>
+
+			<h3>Color Palette</h3>
+
+			Palette URL:
+			<a
+				href="https://coolors.co/1f3a3d-f2a541-4a6fa5-f7f5f0"
+				target="_blank"
+				>https://coolors.co/1f3a3d-f2a541-4a6fa5-f7f5f0</a
+			>
+
+			<table class="colors">
+				<tbody>
+					<tr>
+						<th>Primary</th>
+						<th>Secondary</th>
+						<th>Accent 1</th>
+						<th>Accent 2</th>
+					</tr>
+					<tr>
+						<td class="primary">#1F3A3D</td>
+						<td class="secondary">#F2A541</td>
+						<td class="accent1">#4A6FA5</td>
+						<td class="accent2">#F7F5F0</td>
+					</tr>
+				</tbody>
+			</table>
+
+			<h3>Typography</h3>
+			<h4>Heading Font: Chakra Petch</h4>
+			<h4>Paragraph Font: Nunito</h4>
+
+			<h3>Normal paragraph example</h3>
+			<p>
+				Helping dads pick the right classic or co-op game for every stage of growing up.
+			</p>
+
+			<h3>Colored paragraph example</h3>
+			<p class="colored">
+				Helping dads pick the right classic or co-op game for every stage of growing up.
+			</p>
+
+			<hr />
+			<h2>Content</h2>
+
+			<h3>Home Page - The Game Vault</h3>
+			<h4>Shoulder-to-Shoulder Gaming</h4>
+			<p>
+				Turn your list of favorite classic adventures and couch co-op games into
+				a real family plan. Filter the vault by age bracket or play style to find
+				the right picks for your kids.
+			</p>
+			<img
+				src="images/home-hero.jpg"
+				alt="Father and Son Gaming"
+				width="600"
+			/>
+
+			<h4>What Makes a Great First Game?</h4>
+			<p>
+				Great starter games use simple controls, clear visuals with little
+				reading, and forgiving couch co-op so you can jump in and help.
+			</p>
+
+			<h4>Game Card</h4>
+			<p>
+				Sonic the Hedgehog 2 (Ages 4-6, 1990s, E, Sega Genesis, Couch Co-op):
+				Let your kid play as Tails so they can jump in and help without
+				triggering a Game Over.
+			</p>
+
+			<h3>Child Page - The Growing-Up Roadmap</h3>
+			<h4>Your Growing-Up Roadmap</h4>
+			<p>
+				Build your personal family game list in one place. Add or remove titles
+				anytime and track your total picks.
+			</p>
+			<img
+				src="images/roadmap-banner.jpg"
+				alt="Father and Son Observing World"
+				width="600"
+			/>
+
+			<h4>The Couch Co-op Playbook</h4>
+			<p>
+				Let your kid take Player 1 so they lead the adventure while you play support. Use modern save states or assist modes to keep them motivated while playing difficult retro games.
+			</p>
+
+			<hr />
+			<h2>Wireframes</h2>
+
+			<h3>Landing Page</h3>
+			<p>
+				Desktop places the header nav, hero section, starter guide, two-dropdown
+				filter bar, and 3-column game grid above the footer; mobile stacks into a
+				single column.
+			</p>
+			<img
+				src="images/home-wireframe.png"
+				alt="Home page wireframe"
+				width="800"
+			/>
+
+			<h3>Growing-Up Roadmap Page</h3>
+			<p>
+				Shares the same header and footer, placing the banner, an add-game bar
+				with a total count, a single roadmap list with remove buttons, and the
+				Couch Co-op Playbook.
+			</p>
+			<img
+				src="images/roadmap-wireframe.png"
+				alt="Growing-Up Roadmap child page wireframe"
+				width="800"
+			/>
+		</main>
+	</body>
+</html>

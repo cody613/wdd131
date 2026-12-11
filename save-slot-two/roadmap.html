@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Cody Hewitt">
+    <meta name="description" content="Build your personal family gaming roadmap by adding and removing games and reading couch co-op tips.">
+    <title>Save Slot Two | Growing-Up Roadmap</title>
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="roadmap.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <img src="images/logo.jpg" alt="Save Slot Two controller logo" width="48" height="48">
+                <span>SAVE SLOT TWO</span>
+            </a>
+            <button type="button" class="menu-btn" id="menu-btn" aria-label="Toggle menu">&#9776;</button>
+            <nav class="site-nav" id="site-nav">
+                <a href="index.html">Game Vault</a>
+                <a href="roadmap.html" class="active" aria-current="page">Growing-Up Roadmap</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="banner">
+            <img src="images/roadmap-banner.jpg" alt="Father and son looking out over a fantasy world" width="600"
+                height="240" fetchpriority="high">
+            <h1>Your Growing-Up Roadmap</h1>
+            <p>
+                Build your personal family game list in one place. Add or remove titles
+                anytime and track your total picks.
+            </p>
+        </section>
+
+        <section class="roadmap-section">
+            <div class="control-bar">
+                <div class="control-group grow">
+                    <label for="game-select">Add Game</label>
+                    <select id="game-select">
+                        <option value="">Select a game from the vault</option>
+                    </select>
+                </div>
+                <button type="button" class="btn-primary" id="add-btn">+ Add to List</button>
+                <p class="count-pill">Total Games: <span id="total-count">0</span></p>
+            </div>
+            <p class="status-message" id="status-message"></p>
+
+            <div class="roadmap-panel">
+                <h2>My Family Roadmap List</h2>
+                <ul class="roadmap-list" id="roadmap-list"></ul>
+            </div>
+        </section>
+
+        <section class="info-box">
+            <h2>The Couch Co-op Playbook</h2>
+            <p>
+                Let your kid take Player 1 so they can lead the adventure with you as support. Use modern save states or
+                assist modes to keep them motivated while playing difficult retro games.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Save Slot Two | WDD 131 Project</p>
+            <div class="footer-links">
+                <a href="index.html">Game Vault</a>
+                <a href="roadmap.html">Growing-Up Roadmap</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

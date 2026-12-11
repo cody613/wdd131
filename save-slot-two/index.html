@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Cody Hewitt">
+    <meta name="description" content="Save Slot Two will help dads filter classic and couch co-op games by play style and age brackets to plan family gaming.">
+    <title>Save Slot Two | The Game Vault</title>
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="main.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <img src="images/logo.jpg" alt="Save Slot Two controller logo" width="48" height="48">
+                <span>SAVE SLOT TWO</span>
+            </a>
+            <button type="button" class="menu-btn" id="menu-btn" aria-label="Toggle menu">&#9776;</button>
+            <nav class="site-nav" id="site-nav">
+                <a href="index.html" class="active" aria-current="page">Game Vault</a>
+                <a href="roadmap.html">Growing-Up Roadmap</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Shoulder-to-Shoulder Gaming</h1>
+                <p>
+                    Turn your list of favorite games into a real family plan. Filter the vault
+                    by play style or age bracket to find the right picks for your kids.
+                </p>
+            </div>
+            <img src="images/home-hero.jpg" alt="Father and son playing a game together on the couch" width="600" height="450" fetchpriority="high">
+        </section>
+
+        <section class="info-box">
+            <h2>What Makes a Great First Game?</h2>
+            <p>
+                A great starter game uses simple controls, clear visuals, light reading, and
+                forgiving couch co-op so you can jump in and help.
+            </p>
+        </section>
+
+        <section class="vault-section">
+            <h2>The Game Vault</h2>
+            <div class="control-bar">
+                <div class="control-group">
+                    <label for="age-filter">Age Bracket</label>
+                    <select id="age-filter">
+                        <option value="all">All Ages</option>
+                        <option value="4-6">Ages 4-6</option>
+                        <option value="7-9">Ages 7-9</option>
+                        <option value="10-12">Ages 10-12</option>
+                        <option value="13+">Ages 13+</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="style-filter">Play Style</label>
+                    <select id="style-filter">
+                        <option value="all">All Play Styles</option>
+                        <option value="Couch Co-op">Couch Co-op</option>
+                        <option value="Pass the Controller">Pass the Controller</option>
+                    </select>
+                </div>
+                <button type="button" class="btn-primary" id="reset-btn">Reset Filters</button>
+            </div>
+            <div class="game-grid" id="game-grid"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Save Slot Two | WDD 131 Project</p>
+            <div class="footer-links">
+                <a href="index.html">Game Vault</a>
+                <a href="roadmap.html">Growing-Up Roadmap</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
